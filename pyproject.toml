@@ -1,5 +1,5 @@
 [project]
-name = "fastmcp-file-server"
+name = "iflow-mcp_luxshan2000-fastmcp-file-server"
 version = "0.1.0"
 description = "Secure MCP file server with multi-tier authentication"
 readme = "README.md"
@@ -9,7 +9,7 @@ authors = [
 ]
 keywords = [
     "mcp",
-    "model-context-protocol", 
+    "model-context-protocol",
     "ai-assistant",
     "file-server",
     "claude-desktop",
@@ -52,6 +52,9 @@ Issues = "https://github.com/Luxshan2000/fastmcp-file-server/issues"
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fastmcp_file_server"]
 
 [tool.black]
 line-length = 88
